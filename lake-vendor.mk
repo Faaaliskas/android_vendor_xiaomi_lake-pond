@@ -14,10 +14,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/bin/atcid:$(TARGET_COPY_OUT_VENDOR)/bin/atcid \
     vendor/xiaomi/lake/proprietary/vendor/bin/audiocmdservice_atci:$(TARGET_COPY_OUT_VENDOR)/bin/audiocmdservice_atci \
     vendor/xiaomi/lake/proprietary/vendor/bin/autobt:$(TARGET_COPY_OUT_VENDOR)/bin/autobt \
-    vendor/xiaomi/lake/proprietary/vendor/bin/awk:$(TARGET_COPY_OUT_VENDOR)/bin/awk \
     vendor/xiaomi/lake/proprietary/vendor/bin/bip:$(TARGET_COPY_OUT_VENDOR)/bin/bip \
-    vendor/xiaomi/lake/proprietary/vendor/bin/boringssl_self_test32:$(TARGET_COPY_OUT_VENDOR)/bin/boringssl_self_test32 \
-    vendor/xiaomi/lake/proprietary/vendor/bin/boringssl_self_test64:$(TARGET_COPY_OUT_VENDOR)/bin/boringssl_self_test64 \
     vendor/xiaomi/lake/proprietary/vendor/bin/bp_id_attestation:$(TARGET_COPY_OUT_VENDOR)/bin/bp_id_attestation \
     vendor/xiaomi/lake/proprietary/vendor/bin/bp_kmsetkey_ca:$(TARGET_COPY_OUT_VENDOR)/bin/bp_kmsetkey_ca \
     vendor/xiaomi/lake/proprietary/vendor/bin/cal_tool:$(TARGET_COPY_OUT_VENDOR)/bin/cal_tool \
@@ -29,13 +26,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/bin/dconfig:$(TARGET_COPY_OUT_VENDOR)/bin/dconfig \
     vendor/xiaomi/lake/proprietary/vendor/bin/dexecutor:$(TARGET_COPY_OUT_VENDOR)/bin/dexecutor \
     vendor/xiaomi/lake/proprietary/vendor/bin/displayfeature:$(TARGET_COPY_OUT_VENDOR)/bin/displayfeature \
-    vendor/xiaomi/lake/proprietary/vendor/bin/dmabuf_dump:$(TARGET_COPY_OUT_VENDOR)/bin/dmabuf_dump \
     vendor/xiaomi/lake/proprietary/vendor/bin/dmc_core:$(TARGET_COPY_OUT_VENDOR)/bin/dmc_core \
     vendor/xiaomi/lake/proprietary/vendor/bin/doeapp-memtester:$(TARGET_COPY_OUT_VENDOR)/bin/doeapp-memtester \
     vendor/xiaomi/lake/proprietary/vendor/bin/doeapp-sat:$(TARGET_COPY_OUT_VENDOR)/bin/doeapp-sat \
     vendor/xiaomi/lake/proprietary/vendor/bin/dreport:$(TARGET_COPY_OUT_VENDOR)/bin/dreport \
     vendor/xiaomi/lake/proprietary/vendor/bin/dtc_vendor:$(TARGET_COPY_OUT_VENDOR)/bin/dtc_vendor \
-    vendor/xiaomi/lake/proprietary/vendor/bin/dumpsys:$(TARGET_COPY_OUT_VENDOR)/bin/dumpsys \
     vendor/xiaomi/lake/proprietary/vendor/bin/em_hidl:$(TARGET_COPY_OUT_VENDOR)/bin/em_hidl \
     vendor/xiaomi/lake/proprietary/vendor/bin/epdg_wod:$(TARGET_COPY_OUT_VENDOR)/bin/epdg_wod \
     vendor/xiaomi/lake/proprietary/vendor/bin/factory:$(TARGET_COPY_OUT_VENDOR)/bin/factory \
@@ -104,7 +99,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/bin/lib3a.ccu.dm:$(TARGET_COPY_OUT_VENDOR)/bin/lib3a.ccu.dm \
     vendor/xiaomi/lake/proprietary/vendor/bin/lib3a.ccu.pm:$(TARGET_COPY_OUT_VENDOR)/bin/lib3a.ccu.pm \
     vendor/xiaomi/lake/proprietary/vendor/bin/loghidlvendorservice:$(TARGET_COPY_OUT_VENDOR)/bin/loghidlvendorservice \
-    vendor/xiaomi/lake/proprietary/vendor/bin/logwrapper:$(TARGET_COPY_OUT_VENDOR)/bin/logwrapper \
     vendor/xiaomi/lake/proprietary/vendor/bin/md_monitor:$(TARGET_COPY_OUT_VENDOR)/bin/md_monitor \
     vendor/xiaomi/lake/proprietary/vendor/bin/md_monitor_ctrl:$(TARGET_COPY_OUT_VENDOR)/bin/md_monitor_ctrl \
     vendor/xiaomi/lake/proprietary/vendor/bin/meta_tst:$(TARGET_COPY_OUT_VENDOR)/bin/meta_tst \
@@ -130,7 +124,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/bin/rt5512_calibration:$(TARGET_COPY_OUT_VENDOR)/bin/rt5512_calibration \
     vendor/xiaomi/lake/proprietary/vendor/bin/rttv:$(TARGET_COPY_OUT_VENDOR)/bin/rttv \
     vendor/xiaomi/lake/proprietary/vendor/bin/sensors_test:$(TARGET_COPY_OUT_VENDOR)/bin/sensors_test \
-    vendor/xiaomi/lake/proprietary/vendor/bin/sh:$(TARGET_COPY_OUT_VENDOR)/bin/sh \
     vendor/xiaomi/lake/proprietary/vendor/bin/starter:$(TARGET_COPY_OUT_VENDOR)/bin/starter \
     vendor/xiaomi/lake/proprietary/vendor/bin/stp_dump3:$(TARGET_COPY_OUT_VENDOR)/bin/stp_dump3 \
     vendor/xiaomi/lake/proprietary/vendor/bin/stroke:$(TARGET_COPY_OUT_VENDOR)/bin/stroke \
@@ -140,12 +133,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/bin/thermal_manager:$(TARGET_COPY_OUT_VENDOR)/bin/thermal_manager \
     vendor/xiaomi/lake/proprietary/vendor/bin/thermalloadalgod:$(TARGET_COPY_OUT_VENDOR)/bin/thermalloadalgod \
     vendor/xiaomi/lake/proprietary/vendor/bin/tidad@1.2:$(TARGET_COPY_OUT_VENDOR)/bin/tidad@1.2 \
-    vendor/xiaomi/lake/proprietary/vendor/bin/toolbox:$(TARGET_COPY_OUT_VENDOR)/bin/toolbox \
-    vendor/xiaomi/lake/proprietary/vendor/bin/toybox_vendor:$(TARGET_COPY_OUT_VENDOR)/bin/toybox_vendor \
-    vendor/xiaomi/lake/proprietary/vendor/bin/trusty-ut-ctrl:$(TARGET_COPY_OUT_VENDOR)/bin/trusty-ut-ctrl \
     vendor/xiaomi/lake/proprietary/vendor/bin/v3avpud:$(TARGET_COPY_OUT_VENDOR)/bin/v3avpud \
-    vendor/xiaomi/lake/proprietary/vendor/bin/vndservice:$(TARGET_COPY_OUT_VENDOR)/bin/vndservice \
-    vendor/xiaomi/lake/proprietary/vendor/bin/vndservicemanager:$(TARGET_COPY_OUT_VENDOR)/bin/vndservicemanager \
     vendor/xiaomi/lake/proprietary/vendor/bin/volte_clientapi_ua:$(TARGET_COPY_OUT_VENDOR)/bin/volte_clientapi_ua \
     vendor/xiaomi/lake/proprietary/vendor/bin/volte_imcb:$(TARGET_COPY_OUT_VENDOR)/bin/volte_imcb \
     vendor/xiaomi/lake/proprietary/vendor/bin/volte_imsm_93:$(TARGET_COPY_OUT_VENDOR)/bin/volte_imsm_93 \
@@ -158,7 +146,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/bin/wlan_assistant:$(TARGET_COPY_OUT_VENDOR)/bin/wlan_assistant \
     vendor/xiaomi/lake/proprietary/vendor/bin/wmt_launcher:$(TARGET_COPY_OUT_VENDOR)/bin/wmt_launcher \
     vendor/xiaomi/lake/proprietary/vendor/bin/wmt_loader:$(TARGET_COPY_OUT_VENDOR)/bin/wmt_loader \
-    vendor/xiaomi/lake/proprietary/vendor/bin/wpa_cli:$(TARGET_COPY_OUT_VENDOR)/bin/wpa_cli \
     vendor/xiaomi/lake/proprietary/vendor/build_c3na.prop:$(TARGET_COPY_OUT_VENDOR)/build_c3na.prop \
     vendor/xiaomi/lake/proprietary/vendor/build_c3ncn.prop:$(TARGET_COPY_OUT_VENDOR)/build_c3ncn.prop \
     vendor/xiaomi/lake/proprietary/vendor/build_c3nl.prop:$(TARGET_COPY_OUT_VENDOR)/build_c3nl.prop \
@@ -184,10 +171,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/etc/aconfig_flags.pb:$(TARGET_COPY_OUT_VENDOR)/etc/aconfig_flags.pb \
     vendor/xiaomi/lake/proprietary/vendor/etc/aee-commit:$(TARGET_COPY_OUT_VENDOR)/etc/aee-commit \
     vendor/xiaomi/lake/proprietary/vendor/etc/aee-config:$(TARGET_COPY_OUT_VENDOR)/etc/aee-config \
-    vendor/xiaomi/lake/proprietary/vendor/etc/aidl/hfp/hfp_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/hfp/hfp_codec_capabilities.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs \
     vendor/xiaomi/lake/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.json \
-    vendor/xiaomi/lake/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs \
     vendor/xiaomi/lake/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.json \
     vendor/xiaomi/lake/proprietary/vendor/etc/apdb/APDB_MT6768_S01__W2442:$(TARGET_COPY_OUT_VENDOR)/etc/apdb/APDB_MT6768_S01__W2442 \
     vendor/xiaomi/lake/proprietary/vendor/etc/apdb/APDB_MT6768_S01__W2442_ENUM:$(TARGET_COPY_OUT_VENDOR)/etc/apdb/APDB_MT6768_S01__W2442_ENUM \
@@ -328,10 +312,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/etc/battery_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/battery_info.xml \
     vendor/xiaomi/lake/proprietary/vendor/etc/bluetooth_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_audio_policy_configuration.xml \
     vendor/xiaomi/lake/proprietary/vendor/etc/bluetooth_offload_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_offload_audio_policy_configuration.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/boringssl_self_test.zygote64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote64.rc \
-    vendor/xiaomi/lake/proprietary/vendor/etc/boringssl_self_test.zygote64_32.rc:$(TARGET_COPY_OUT_VENDOR)/etc/boringssl_self_test.zygote64_32.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/breakwhiteapplist.xml:$(TARGET_COPY_OUT_VENDOR)/etc/breakwhiteapplist.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/build_flags.json:$(TARGET_COPY_OUT_VENDOR)/etc/build_flags.json \
     vendor/xiaomi/lake/proprietary/vendor/etc/camera/anc_fullhdr_algo_cache:$(TARGET_COPY_OUT_VENDOR)/etc/camera/anc_fullhdr_algo_cache \
     vendor/xiaomi/lake/proprietary/vendor/etc/camera/anc_fullhdr_binary_cache:$(TARGET_COPY_OUT_VENDOR)/etc/camera/anc_fullhdr_binary_cache \
     vendor/xiaomi/lake/proprietary/vendor/etc/camera/anc_fullhdr_model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/anc_fullhdr_model \
@@ -685,10 +666,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/aee_aedv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aee_aedv.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/aee_aedv64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aee_aedv64.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-aidl.mediatek.rc \
-    vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.bluetooth-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth-service-mediatek.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.boot-service.mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.boot-service.mtk.rc \
-    vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.drm-service.clearkey.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.clearkey.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.gatekeeper-service.beanpod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service.beanpod.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
@@ -696,18 +675,15 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.keymaster@4.1-service.beanpod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.1-service.beanpod.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.media.c2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2-mediatek.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
-    vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.sensors-service-multihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors-service-multihal.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.tetheroffload-V1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.tetheroffload-V1-service.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.usb-aidl-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb-aidl-service.mediatek.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.usb.gadget-aidl-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb.gadget-aidl-service.mediatek.rc \
-    vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.wifi-service-lazy.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi-service-lazy.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/android.hardware.wifi.supplicant-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi.supplicant-service.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/arm.mali.platform-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/arm.mali.platform-mediatek.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/atci_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/atci_service.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/atcid.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/atcid.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/audiocmdservice_atci.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/audiocmdservice_atci.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/bootperf.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bootperf.rc \
-    vendor/xiaomi/lake/proprietary/vendor/etc/init/boringssl_self_test.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boringssl_self_test.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/chipinfo_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chipinfo_init.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/cit.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cit.rc \
@@ -783,7 +759,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/muxreport.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/muxreport.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/netdagent.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netdagent.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/networksetting.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/networksetting.rc \
-    vendor/xiaomi/lake/proprietary/vendor/etc/init/nfc-service-nxp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-nxp.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/thermal-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermal-mediatek.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/v3avpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud.rc \
@@ -810,7 +785,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/vendor.xiaomi.hardware.vsimapp@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.vsimapp@1.0-service.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/vendor.xiaomi.sensor.citsensorservice@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.sensor.citsensorservice@2.0-service.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/vibrator-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vibrator-mtk-default.rc \
-    vendor/xiaomi/lake/proprietary/vendor/etc/init/vndservicemanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vndservicemanager.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/volte_clientapi_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/volte_clientapi_ua.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/init/wlan_assistant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wlan_assistant.rc \
     vendor/xiaomi/lake/proprietary/vendor/etc/ipsec/ipsec.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.conf \
@@ -882,7 +856,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/etc/misound_res.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res.bin \
     vendor/xiaomi/lake/proprietary/vendor/etc/misound_res_headphone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_headphone.bin \
     vendor/xiaomi/lake/proprietary/vendor/etc/misound_res_spk.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_spk.bin \
-    vendor/xiaomi/lake/proprietary/vendor/etc/mkshrc:$(TARGET_COPY_OUT_VENDOR)/etc/mkshrc \
     vendor/xiaomi/lake/proprietary/vendor/etc/modules_table.csv:$(TARGET_COPY_OUT_VENDOR)/etc/modules_table.csv \
     vendor/xiaomi/lake/proprietary/vendor/etc/mtk_platform_codecs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mtk_platform_codecs_config.xml \
     vendor/xiaomi/lake/proprietary/vendor/etc/partition_permission.sh:$(TARGET_COPY_OUT_VENDOR)/etc/partition_permission.sh \
@@ -1162,64 +1135,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
     vendor/xiaomi/lake/proprietary/vendor/lib/AVCSecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib/AVCSecureVdecCA.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/VP9SecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib/VP9SecureVdecCA.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.common-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.common-util.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common-util.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.common@5.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common@5.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.common@6.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common@6.0-util.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.common@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common@6.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.core-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.core-V2-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.core-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.core-impl-mediatek.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.core.sounddose-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.core.sounddose-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.effect-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.effect-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio.effect@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.effect@6.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.audio@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio@6.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.bluetooth.audio-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.bluetooth.audio-V4-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.bluetooth.audio-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.bluetooth.audio-impl-mediatek.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.bluetooth.audio@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.bluetooth.audio@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.bluetooth.audio@2.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.common-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.common.fmq-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.common.fmq-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.allocator-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.allocator-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.allocator@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.allocator@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.allocator@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.allocator@3.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.allocator@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.allocator@4.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.bufferqueue@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.bufferqueue@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.bufferqueue@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.bufferqueue@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.common-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common-V4-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.common-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common-V5-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.common@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.common@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.common@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.common@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.mapper@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.mapper@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.mapper@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.mapper@2.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.mapper@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.mapper@3.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.graphics.mapper@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.mapper@4.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.media.bufferpool2-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media.bufferpool2-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.media.bufferpool@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media.bufferpool@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.media.c2-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media.c2-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.media.c2@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media.c2@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.media.c2@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media.c2@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.media.c2@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media.c2@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.media.omx@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media.omx@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.media@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.media@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.nfc@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.nfc@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.nfc@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.nfc@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.nfc@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.nfc@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.radio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.radio@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.radio@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.radio@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.renderscript@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.renderscript@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.secure_element@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.secure_element@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hardware.soundtrigger3-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.soundtrigger3-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hidl.allocator@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hidl.allocator@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hidl.memory.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hidl.memory.token@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hidl.memory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hidl.memory@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hidl.safe_union@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hidl.safe_union@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hidl.token@1.0-utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hidl.token@1.0-utils.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.hidl.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hidl.token@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.media.audio.common.types-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.media.audio.common.types-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.media.soundtrigger.types-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.media.soundtrigger.types-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.system.suspend-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.system.suspend-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/android.system.wifi.keystore@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.system.wifi.keystore@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/arm.graphics-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/arm.graphics-V5-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/arm.mali.platform-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/arm.mali.platform-V2-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/egl/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/lib/egl/egl.cfg \
@@ -1229,7 +1146,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/egl/libMEOW_gift.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libMEOW_gift.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/egl/libMEOW_qt.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libMEOW_qt.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/egl/libMEOW_trace.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libMEOW_trace.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/ese_spi_nxp.so:$(TARGET_COPY_OUT_VENDOR)/lib/ese_spi_nxp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/gc13a0_lce_front_iii_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/gc13a0_lce_front_iii_mipi_raw_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/gc13a0_lce_front_iii_mipi_raw_xts_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/gc13a0_lce_front_iii_mipi_raw_xts_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/hi556_king_front_ii_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/hi556_king_front_ii_mipi_raw_tuning.so \
@@ -1272,9 +1188,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libNoFpsActor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libNoFpsActor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenCL.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libQstAlgo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libQstAlgo.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libRSCpuRef.so:$(TARGET_COPY_OUT_VENDOR)/lib/libRSCpuRef.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libRSDriver.so:$(TARGET_COPY_OUT_VENDOR)/lib/libRSDriver.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libRS_internal.so:$(TARGET_COPY_OUT_VENDOR)/lib/libRS_internal.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libTEECommon.so:$(TARGET_COPY_OUT_VENDOR)/lib/libTEECommon.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libTrueSight.so:$(TARGET_COPY_OUT_VENDOR)/lib/libTrueSight.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/lib_iir.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib_iir.so \
@@ -1283,10 +1196,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaal_key.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaal_key.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaal_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaal_sec.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaalservice.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaalservice.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libaconfig_storage_read_api_cc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaconfig_storage_read_api_cc.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaedv.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libalsautils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libalsautils.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libalsautilsv2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libalsautilsv2.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libapmonitor_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libapmonitor_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libappgamepq.so:$(TARGET_COPY_OUT_VENDOR)/lib/libappgamepq.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libapu_mdw.so:$(TARGET_COPY_OUT_VENDOR)/lib/libapu_mdw.so \
@@ -1296,9 +1206,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libasn1c_core.so:$(TARGET_COPY_OUT_VENDOR)/lib/libasn1c_core.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libasn1c_mapi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libasn1c_mapi.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libasn1c_mdmi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libasn1c_mdmi.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libaudio_aidl_conversion_common_ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudio_aidl_conversion_common_ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaudio_param_parser-vnd.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudio_param_parser-vnd.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libaudioaidlcommon.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudioaidlcommon.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaudiocompensationfilter_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiocompensationfilter_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaudiocompensationfilterc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiocompensationfilterc.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaudiocomponentengine_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiocomponentengine_vendor.so \
@@ -1310,17 +1218,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaudiopolicyconfigxml_mtk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiopolicyconfigxml_mtk_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaudioprimarydevicehalifclient.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudioprimarydevicehalifclient.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaudiotoolkit_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiotoolkit_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libaudioutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudioutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libaurisysdemo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaurisysdemo.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libavservices_minijail.so:$(TARGET_COPY_OUT_VENDOR)/lib/libavservices_minijail.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libbase.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbase.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libbcinfo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbcinfo.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbessound_hd_mtk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbessound_hd_mtk_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbinder.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libblas.so:$(TARGET_COPY_OUT_VENDOR)/lib/libblas.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libblisrc32_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libblisrc32_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libbluetooth_audio_session.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_audio_session.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libbluetooth_audio_session_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_audio_session_aidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbluetooth_audio_session_aidl_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_audio_session_aidl_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbluetooth_audio_session_mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_audio_session_mediatek.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbluetooth_hw_test.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_hw_test.so \
@@ -1330,28 +1230,16 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbluetoothem_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetoothem_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbt-vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbt-vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbwc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbwc.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libc++.so:$(TARGET_COPY_OUT_VENDOR)/lib/libc++.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcam.halsensor.hwintegration.isp4t.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcam.halsensor.hwintegration.isp4t.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcamera_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcamera_metadata.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcap.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcap.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcapctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcapctrl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcarrierconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcarrierconfig.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libccci_util.so:$(TARGET_COPY_OUT_VENDOR)/lib/libccci_util.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libclang_rt.ubsan_standalone-arm-android.so:$(TARGET_COPY_OUT_VENDOR)/lib/libclang_rt.ubsan_standalone-arm-android.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libclient2slpi.notifier.so:$(TARGET_COPY_OUT_VENDOR)/lib/libclient2slpi.notifier.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_aidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_fsr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_fsr.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_hal_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_hal_common.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_hidl@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_hidl@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_hidl@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_hidl@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_hidl@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_hidl@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_hidl_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_hidl_plugin.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_mtk_c2store.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_mtk_c2store.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_mtk_vdec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_mtk_vdec.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_mtk_venc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_mtk_venc.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_soft_common.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_soft_common.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_vpp_fa_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vpp_fa_plugin.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_vpp_mi_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vpp_mi_plugin.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcodec2_vpp_qt_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcodec2_vpp_qt_plugin.so \
@@ -1359,33 +1247,22 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcolortempmode.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcolortempmode.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcom.xiaomi.metadatautils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcom.xiaomi.metadatautils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcom.xiaomi.pluginutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcom.xiaomi.pluginutils.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcompiler_rt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcompiler_rt.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcomposer_ext.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcomposer_ext.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libconnfem.so:$(TARGET_COPY_OUT_VENDOR)/lib/libconnfem.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcrypto-mdapp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcrypto-mdapp.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcrypto.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcurl-md.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcurl-md.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcurl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcurl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcurl_xcap_md.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcurl_xcap_md.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcustom_nvram.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcustom_nvram.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcvsd_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcvsd_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libdecrypt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdecrypt.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libdisplayfeature.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdisplayfeature.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libdisplayfeatureservice.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdisplayfeatureservice.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libdither.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdither.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libdmabufheap.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdmabufheap.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdrm.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libdynamiclog.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdynamiclog.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libeffects.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeffects.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libeffectsconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeffectsconfig.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libexpat.so:$(TARGET_COPY_OUT_VENDOR)/lib/libexpat.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libeyecare.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeyecare.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libfgauge_gm30.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfgauge_gm30.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libfile_op.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfile_op.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libflatbuffers-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libflatbuffers-cpp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libflatmode.so:$(TARGET_COPY_OUT_VENDOR)/lib/libflatmode.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libfmq.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfmq.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libformatter.so:$(TARGET_COPY_OUT_VENDOR)/lib/libformatter.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libgamehdr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgamehdr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libged.so:$(TARGET_COPY_OUT_VENDOR)/lib/libged.so \
@@ -1394,7 +1271,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libgpudataproducer.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgpudataproducer.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libgralloc_extra.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgralloc_extra.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libgralloc_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgralloc_metadata.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libgralloctypes.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgralloctypes.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libgralloctypes_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgralloctypes_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libgz_gp_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgz_gp_client.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libgz_uree.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgz_uree.so \
@@ -1402,39 +1278,24 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libh264dec_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib/libh264dec_sa.ca7.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libh264dec_sd.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib/libh264dec_sd.ca7.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libh264dec_se.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib/libh264dec_se.ca7.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libhardware.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhardware.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libhardware_legacy.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhardware_legacy.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libhevce_sb.ca7.android.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhevce_sb.ca7.android.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libhfmanager.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhfmanager.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libhfmanagerwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhfmanagerwrapper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libhidlbase.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidlbase.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libhidlmemory.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidlmemory.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libhidltransport.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidltransport.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libhidparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidparser.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libhwbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhwbinder.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libhwm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhwm.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libicd_decoder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libicd_decoder.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libimgsensorca.so:$(TARGET_COPY_OUT_VENDOR)/lib/libimgsensorca.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libimsg_log.so:$(TARGET_COPY_OUT_VENDOR)/lib/libimsg_log.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libion.so:$(TARGET_COPY_OUT_VENDOR)/lib/libion.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libion_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libion_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libion_ulit.so:$(TARGET_COPY_OUT_VENDOR)/lib/libion_ulit.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libipsec_ims_shr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libipsec_ims_shr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libispcameraca.so:$(TARGET_COPY_OUT_VENDOR)/lib/libispcameraca.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libjsoncpp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libjsoncpp.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libkeystore-wifi-hidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libkeystore-wifi-hidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libladder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libladder.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/liblzma.so:$(TARGET_COPY_OUT_VENDOR)/lib/liblzma.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmbrainSDKv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmbrainSDKv.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libmedia_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmedia_helper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libmediautils_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmediautils_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libmemunreachable.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmemunreachable.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmfido.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmfido.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmiBrightness.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmiBrightness.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmiSensorCtrl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmiSensorCtrl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmiXmlParser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmiXmlParser.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmi_dspp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmi_dspp.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libminijail.so:$(TARGET_COPY_OUT_VENDOR)/lib/libminijail.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libminiui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libminiui.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmisight.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmisight.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmisound.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmisound.so \
@@ -1463,22 +1324,17 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmtksysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtksysutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmvpu_config_data.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmvpu_config_data.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libmvpu_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmvpu_wrapper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libnbaio_mono.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnbaio_mono.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libnetutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnetutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libnvram.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvram.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvram_sec.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libnwk_opt_halwrap_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnwk_opt_halwrap_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libnxp_extamp_intf.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnxp_extamp_intf.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/liboemcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib/liboemcrypto.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpaperMode.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpaperMode.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libpcap.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpcap.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpcdbi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpcdbi.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpcdmr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpcdmr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libperfctl_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpixelflinger.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpixelflinger.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpkm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpkm.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libpng.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpng.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpower.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpower_timer.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpower_timer.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpowerhal.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpowerhal.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpowerhalwrap_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpowerhalwrap_vendor.so \
@@ -1488,38 +1344,23 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpqsharememory.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqsharememory.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpqtuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqtuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libpqxmlparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqxmlparser.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libprocessgroup.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprocessgroup.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libprotobuf-cpp-full-21.12.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprotobuf-cpp-full-21.12.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libprotobuf-cpp-lite-21.12.so:$(TARGET_COPY_OUT_VENDOR)/lib/libprotobuf-cpp-lite-21.12.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libreference-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib/libreference-ril.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/librgbwlightsensor.so:$(TARGET_COPY_OUT_VENDOR)/lib/librgbwlightsensor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/librhytheyecare.so:$(TARGET_COPY_OUT_VENDOR)/lib/librhytheyecare.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libril.so:$(TARGET_COPY_OUT_VENDOR)/lib/libril.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/librilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/librilutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/librt_extamp_intf.so:$(TARGET_COPY_OUT_VENDOR)/lib/librt_extamp_intf.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsdr2hdr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsdr2hdr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsdrparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsdrparser.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsensor_cal@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsensor_cal@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libsfplugin_ccodec_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsfplugin_ccodec_utils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsimlock.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsimlock.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsimmelock.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsimmelock.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsixth.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsixth.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsl_fp_impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsl_fp_impl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libspeech_enh_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libspeech_enh_lib.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libspeechparser_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libspeechparser_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libspeexresampler.so:$(TARGET_COPY_OUT_VENDOR)/lib/libspeexresampler.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libsqlite.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsqlite.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsre.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsre.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libssccalapi@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/libssccalapi@2.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libssl-mdapp.so:$(TARGET_COPY_OUT_VENDOR)/lib/libssl-mdapp.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libssl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libssl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libstagefright_aidl_bufferpool2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_aidl_bufferpool2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libstagefright_bufferpool@2.0.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_bufferpool@2.0.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libstagefright_bufferqueue_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_bufferqueue_helper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libstagefright_foundation.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_foundation.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libswtcc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libswtcc.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libsysenv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsysenv.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libsysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsysutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libteeclientjni.so:$(TARGET_COPY_OUT_VENDOR)/lib/libteeclientjni.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libteeclientjni@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libteeclientjni@1.1.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libteei_daemon_vfs.so:$(TARGET_COPY_OUT_VENDOR)/lib/libteei_daemon_vfs.so \
@@ -1527,20 +1368,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libthha.so:$(TARGET_COPY_OUT_VENDOR)/lib/libthha.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libthhclient.so:$(TARGET_COPY_OUT_VENDOR)/lib/libthhclient.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libtida@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtida@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libtinyalsa.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtinyalsa.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libtinyalsav2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtinyalsav2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libtinycompress.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtinycompress.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libtinyxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtinyxml2.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libtranslator_mapi_v3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtranslator_mapi_v3.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libtranslator_mdmi_v2.8.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtranslator_mdmi_v2.8.2.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libtranslator_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtranslator_utils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libtruetone.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtruetone.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libudf.so:$(TARGET_COPY_OUT_VENDOR)/lib/libudf.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libui.so:$(TARGET_COPY_OUT_VENDOR)/lib/libui.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libunwindstack.so:$(TARGET_COPY_OUT_VENDOR)/lib/libunwindstack.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/liburee_meta_drmkeyinstall.so:$(TARGET_COPY_OUT_VENDOR)/lib/liburee_meta_drmkeyinstall.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutils.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libutilscallstack.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutilscallstack.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libutinterface_custom_md.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutinterface_custom_md.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libutinterface_md.so:$(TARGET_COPY_OUT_VENDOR)/lib/libutinterface_md.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libvcodec_oal.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvcodec_oal.so \
@@ -1548,7 +1381,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libvcodecdrv_header_stub.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvcodecdrv_header_stub.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libvcodecdrv_v3a.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvcodecdrv_v3a.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libverno.so:$(TARGET_COPY_OUT_VENDOR)/lib/libverno.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libvibratorutils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvibratorutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libvideomode.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvideomode.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libvolte_core_shr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvolte_core_shr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libvolte_xdmc_shr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvolte_xdmc_shr.so \
@@ -1563,14 +1395,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libwapi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwapi.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libwifinvramdata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwifinvramdata.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libwo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwo.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libwpa_client.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwpa_client.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libwvkeybox.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwvkeybox.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libwvkeyboxext.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwvkeyboxext.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib/libxml2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libz.so:$(TARGET_COPY_OUT_VENDOR)/lib/libz.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediacas/libclearkeycasplugin.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libdrmclearkeyplugin.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/mediadrm/libmockdrmcryptoplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libmockdrmcryptoplugin.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/meta_wifi_data.so:$(TARGET_COPY_OUT_VENDOR)/lib/meta_wifi_data.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/mt510_king_front_iii_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt510_king_front_iii_mipi_raw_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/mt510_king_front_iii_mipi_raw_xts_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt510_king_front_iii_mipi_raw_xts_tuning.so \
@@ -1580,7 +1406,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/mt6768/libpq_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6768/libpq_sec.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/mt6768/libpqparamparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6768/libpqparamparser.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/nfc_nci.nqx.default.hw.so:$(TARGET_COPY_OUT_VENDOR)/lib/nfc_nci.nqx.default.hw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/nfc_nci_nxp.so:$(TARGET_COPY_OUT_VENDOR)/lib/nfc_nci_nxp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/ov13b10_shine_front_ii_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/ov13b10_shine_front_ii_mipi_raw_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/ov13b10_shine_front_ii_mipi_raw_xts_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/ov13b10_shine_front_ii_mipi_raw_xts_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/ov13b10_stai_main_ii_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/ov13b10_stai_main_ii_mipi_raw_tuning.so \
@@ -1598,41 +1423,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/sc520_truly_front_i_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/sc520_truly_front_i_mipi_raw_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/sc520_truly_front_i_mipi_raw_xts_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib/sc520_truly_front_i_mipi_raw_xts_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/sensors.touch.detect.so:$(TARGET_COPY_OUT_VENDOR)/lib/sensors.touch.detect.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/server_configurable_flags.so:$(TARGET_COPY_OUT_VENDOR)/lib/server_configurable_flags.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libaecsw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libaecsw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libaecsw_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libaecsw_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libagc1sw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libagc1sw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libagc1sw_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libagc1sw_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libagc2sw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libagc2sw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libagc2sw_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libagc2sw_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libaudiopreprocessing.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libaudiopreprocessing.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libbassboostsw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libbassboostsw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libbundleaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libbundleaidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libbundlewrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libbundlewrapper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libdownmix.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libdownmix.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libdownmixaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libdownmixaidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libdynamicsprocessingaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libdynamicsprocessingaidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libdynproc.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libdynproc.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libeffectproxy.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libeffectproxy.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libenvreverbsw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libenvreverbsw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libequalizersw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libequalizersw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libextensioneffect.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libextensioneffect.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libhapticgenerator.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libhapticgenerator.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libhapticgeneratoraidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libhapticgeneratoraidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libldnhncr.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libldnhncr.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libloudnessenhanceraidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libloudnessenhanceraidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libmisoundfx_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libmisoundfx_aidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libnssw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libnssw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libnssw_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libnssw_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libpreprocessingaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libpreprocessingaidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libpreprocessingaidl_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libpreprocessingaidl_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libpresetreverbsw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libpresetreverbsw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libreverbaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libreverbaidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libreverbwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libreverbwrapper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libvirtualizersw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libvirtualizersw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libvisualizer.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libvisualizer.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libvisualizeraidl.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libvisualizeraidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/soundfx/libvolumesw.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libvolumesw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.mediatek.framework.mtksf_ext-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.framework.mtksf_ext-V2-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.mediatek.framework.mtksf_ext-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.framework.mtksf_ext-V3-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.mediatek.hardware.apmonitor-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.apmonitor-V1-ndk.so \
@@ -1678,8 +1474,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.mediatek.hardware.rcs-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.rcs-V1-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.mediatek.hardware.rcs@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.rcs@2.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.mediatek.hardware.videotelephony-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.videotelephony-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/vendor.nxp.nxpese@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.nxp.nxpese@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/vendor.nxp.nxpnfc@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.nxp.nxpnfc@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.xiaomi.hardware.displayfeature@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.xiaomi.hardware.displayfeature@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.xiaomi.hardware.mfidoca@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.xiaomi.hardware.mfidoca@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/vendor.xiaomi.hardware.mlipay@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.xiaomi.hardware.mlipay@1.0.so \
@@ -1695,146 +1489,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/wechat.beanpod.so:$(TARGET_COPY_OUT_VENDOR)/lib/wechat.beanpod.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/AVCSecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib64/AVCSecureVdecCA.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/VP9SecureVdecCA.so:$(TARGET_COPY_OUT_VENDOR)/lib64/VP9SecureVdecCA.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.frameworks.cameraservice.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.cameraservice.common-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.frameworks.cameraservice.device-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.cameraservice.device-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.frameworks.cameraservice.service-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.cameraservice.service-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.frameworks.stats-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.frameworks.stats-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.common-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.common-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-util.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.common@5.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@5.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.common@6.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@6.0-util.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.common@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@6.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.core-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.core-V2-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.core-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.core-impl-mediatek.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.core.sounddose-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.core.sounddose-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.effect-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.effect-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio.effect@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.effect@6.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.audio@6.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio@6.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.biometrics.common-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.common-V4-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.biometrics.fingerprint@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.fingerprint@2.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.bluetooth-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.bluetooth.audio-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-V4-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-impl-mediatek.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.boot-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.boot@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.boot@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.common@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.common@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.device-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.device@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.device@3.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.device@3.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.3.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.device@3.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.4.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.device@3.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.5.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.device@3.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.6.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.metadata-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.metadata-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.provider-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.provider@2.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.4.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.provider@2.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.5.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.camera.provider@2.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.6.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.common.fmq-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common.fmq-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.contexthub-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.contexthub-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.drm-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.dumpstate-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.dumpstate-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.gatekeeper-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.gatekeeper-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.gnss-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.gnss-V4-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.allocator-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.allocator@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.allocator@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@3.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.allocator@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@4.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.bufferqueue@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.bufferqueue@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.bufferqueue@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.bufferqueue@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.common-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common-V4-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.common-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common-V5-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.common@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.common@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.common@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.composer3-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.composer3-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.mapper@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.mapper@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@2.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.mapper@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@3.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.graphics.mapper@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@4.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.health-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.health-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.health-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.health-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.health@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.health@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.ir@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.ir@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.keymaster-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.keymaster-V4-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.keymaster@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.keymaster@3.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.keymaster@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.keymaster@4.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.keymaster@4.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.keymaster@4.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.light-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.light-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.light-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.light-V2-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.light@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.light@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.media.bufferpool2-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.bufferpool2-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.media.bufferpool@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.bufferpool@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.media.c2-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.c2-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.media.c2@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.c2@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.media.c2@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.c2@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.media.c2@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.c2@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.media.omx@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.omx@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.media@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.memtrack-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.memtrack-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.nfc-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.nfc-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.nfc@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.nfc@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.nfc@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.nfc@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.nfc@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.nfc@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.power-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-V4-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.power-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-V5-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.power-service-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-service-mediatek.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.power@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.power@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.power@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.config-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.config-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.data-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.data-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.ims-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.ims-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.messaging-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.messaging-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.modem-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.modem-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.network-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.network-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.sap-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.sap-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.sim-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.sim-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio.voice-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.voice-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.radio@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.renderscript@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.renderscript@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.secure_element-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.secure_element-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.secure_element@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.secure_element@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.security.keymint-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.security.keymint-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.security.secureclock-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.secureclock-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.soundtrigger3-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.soundtrigger3-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.soundtrigger3-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.soundtrigger3-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.tetheroffload-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.tetheroffload-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.usb-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.usb-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.usb.gadget-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.usb.gadget-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.vibrator-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.vibrator-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.wifi-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.wifi.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.common-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.wifi.hostapd-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.hostapd-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hardware.wifi.supplicant-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.supplicant-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hidl.allocator@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.allocator@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hidl.memory.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.memory.token@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hidl.memory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.memory@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hidl.safe_union@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.safe_union@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hidl.token@1.0-utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.token@1.0-utils.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.hidl.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.token@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.media.audio.common.types-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.audio.common.types-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.media.audio.common.types-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.audio.common.types-V3-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.media.soundtrigger.types-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.soundtrigger.types-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.media.soundtrigger.types-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.soundtrigger.types-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.system.keystore2-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.keystore2-V1-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.system.suspend-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.suspend-V1-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/android.system.suspend@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.suspend@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/android.system.wifi.keystore@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.wifi.keystore@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/arm.graphics-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/arm.graphics-V5-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/arm.mali.platform-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/arm.mali.platform-V2-ndk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/chre_atoms_log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/chre_atoms_log.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/chremetrics-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/chremetrics-cpp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/com.fingerprints.extension@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.fingerprints.extension@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/com.xiaomi.plugin.memcpy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.xiaomi.plugin.memcpy.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/com.xiaomi.plugin.mibokeh.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.xiaomi.plugin.mibokeh.so \
@@ -1848,7 +1510,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/egl/libMEOW_gift.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libMEOW_gift.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/egl/libMEOW_qt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libMEOW_qt.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/egl/libMEOW_trace.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libMEOW_trace.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/ese_spi_nxp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/ese_spi_nxp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/gc13a0_lce_front_iii_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/gc13a0_lce_front_iii_mipi_raw_IdxMgr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/gc13a0_lce_front_iii_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/gc13a0_lce_front_iii_mipi_raw_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/gc13a0_lce_front_iii_mipi_raw_xts_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/gc13a0_lce_front_iii_mipi_raw_xts_IdxMgr.so \
@@ -1928,9 +1589,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libNoFpsActor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libNoFpsActor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOpenCL.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libQstAlgo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libQstAlgo.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libRSCpuRef.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libRSCpuRef.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libRSDriver.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libRSDriver.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libRS_internal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libRS_internal.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libSQLiteModule_VER_ALL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSQLiteModule_VER_ALL.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libSonyIMX230PdafLibrary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX230PdafLibrary.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libSonyIMX230PdafLibraryWrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libSonyIMX230PdafLibraryWrapper.so \
@@ -1951,11 +1609,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaalservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaalservice.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libabfadp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libabfadp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libacdk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libacdk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libaconfig_storage_read_api_cc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaconfig_storage_read_api_cc.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaedv.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaimemc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaimemc.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libalsautils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalsautils.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libalsautilsv2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalsautilsv2.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libanc_fullhdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libanc_fullhdr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libanc_night.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libanc_night.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libanc_night_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libanc_night_preview.so \
@@ -1971,9 +1626,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libasn1c_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libasn1c_core.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libasn1c_mapi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libasn1c_mapi.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libasn1c_mdmi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libasn1c_mdmi.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libaudio_aidl_conversion_common_ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudio_aidl_conversion_common_ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaudio_param_parser-vnd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudio_param_parser-vnd.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libaudioaidlcommon.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioaidlcommon.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaudiocompensationfilter_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocompensationfilter_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaudiocompensationfilterc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocompensationfilterc.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaudiocomponentengine_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocomponentengine_vendor.so \
@@ -1985,18 +1638,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaudiopolicyconfigxml_mtk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiopolicyconfigxml_mtk_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaudioprimarydevicehalifclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioprimarydevicehalifclient.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaudiotoolkit_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiotoolkit_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libaudioutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libaurisysdemo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaurisysdemo.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libavservices_minijail.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libavservices_minijail.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libbase.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbase.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libbcinfo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbcinfo.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libbessound_hd_mtk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbessound_hd_mtk_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinder.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libbinderdebug.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinderdebug.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libblas.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libblas.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libblisrc32_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libblisrc32_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libbluetooth_audio_session.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libbluetooth_audio_session_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session_aidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libbluetooth_audio_session_aidl_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session_aidl_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libbluetooth_audio_session_mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session_mediatek.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libbluetooth_hw_test.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_hw_test.so \
@@ -2006,7 +1650,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libbluetoothem_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetoothem_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libbt-vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbt-vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libbwc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbwc.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libc++.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libc++.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libc++_shared.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libc++_shared.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcam.chdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.chdr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcam.feature_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcam.feature_utils.so \
@@ -2046,32 +1689,20 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamdrv_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_isp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamdrv_tuning_mgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_tuning_mgr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamdrv_twin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_twin.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcamera2ndk_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera2ndk_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamera_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera_metadata.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamera_scene.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera_scene.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcameracustom.eis.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.eis.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcameracustom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcap.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcapctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcapctrl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcarrierconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcarrierconfig.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libccci_util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libccci_util.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcharon-ss.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcharon-ss.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libchromanr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libchromanr.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libclang_rt.ubsan_standalone-aarch64-android.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libclient2slpi.notifier.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libclient2slpi.notifier.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_aidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_fsr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_fsr.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_hal_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hal_common.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_hidl@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_hidl@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_hidl@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_hidl_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl_plugin.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_mtk_c2store.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_mtk_c2store.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_mtk_vdec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_mtk_vdec.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_mtk_venc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_mtk_venc.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_soft_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_soft_common.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_vpp_fa_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_fa_plugin.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_vpp_mi_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_mi_plugin.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcodec2_vpp_qt_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vpp_qt_plugin.so \
@@ -2079,32 +1710,19 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcolortempmode.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcolortempmode.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcom.xiaomi.metadatautils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcom.xiaomi.metadatautils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcom.xiaomi.pluginutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcom.xiaomi.pluginutils.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcompiler_rt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcompiler_rt.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcomposer_ext.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcomposer_ext.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libconnfem.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libconnfem.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcppbor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppbor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcppcose_rkp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppcose_rkp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcrypto-mdapp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcrypto-mdapp.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcrypto.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcurl-md.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcurl-md.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcurl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcurl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcurl_xcap_md.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcurl_xcap_md.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcustom_nvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcustom_nvram.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcvsd_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcvsd_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libdecrypt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdecrypt.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libdisplayfeature.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisplayfeature.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libdisplayfeatureservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisplayfeatureservice.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libdither.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdither.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libdmabufheap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdmabufheap.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrm.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libdumpstateutil.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdumpstateutil.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libdynamiclog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdynamiclog.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libeffecthal.base.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeffecthal.base.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libeffects.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeffects.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libeffectsconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeffectsconfig.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libexif.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexif.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libexpat.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexpat.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libeyecare.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeyecare.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libfeature.face.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature.face.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libfeature.stereo.provider.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfeature.stereo.provider.so \
@@ -2118,9 +1736,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libfft_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfft_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libfgauge_gm30.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfgauge_gm30.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libfile_op.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfile_op.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libflatbuffers-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libflatbuffers-cpp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libflatmode.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libflatmode.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libfmq.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfmq.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libforkexecwrap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libforkexecwrap.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libformatter.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libformatter.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libgamehdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgamehdr.so \
@@ -2133,7 +1749,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libgpudataproducer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgpudataproducer.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libgralloc_extra.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloc_extra.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libgralloc_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloc_metadata.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libgralloctypes.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloctypes.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libgralloctypes_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloctypes_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libgz_gp_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgz_gp_client.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libgz_uree.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgz_uree.so \
@@ -2141,17 +1756,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libh264dec_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libh264dec_sa.ca7.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libh264dec_sd.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libh264dec_sd.ca7.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libh264dec_se.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libh264dec_se.ca7.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libhardware.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhardware.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libhardware_legacy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhardware_legacy.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libheichal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libheichal.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libhevce_sb.ca7.android.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhevce_sb.ca7.android.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libhfmanager.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhfmanager.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libhfmanagerwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhfmanagerwrapper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libhidlbase.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidlbase.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libhidlmemory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidlmemory.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libhidltransport.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidltransport.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libhidparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidparser.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libhwbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwbinder.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libhwm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwm.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libhydra.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhydra.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libicd_decoder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libicd_decoder.so \
@@ -2161,32 +1769,16 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libimageio_plat_pipe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimageio_plat_pipe.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libimgsensorca.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimgsensorca.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libimsg_log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimsg_log.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libion.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libion_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libion_mtk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libion_ulit.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libion_ulit.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libipsec_ims_shr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libipsec_ims_shr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libispcameraca.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libispcameraca.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libjpeg-alpha-oal_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeg-alpha-oal_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libjpeg-alpha_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeg-alpha_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libjpeg.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjpeg.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libjsoncpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjsoncpp.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libkeymaster4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster4.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libkeymaster41.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster41.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libkeymaster4_1support.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster4_1support.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libkeymaster4support.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster4support.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libkeymaster_messages.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster_messages.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libkeymaster_portable.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster_portable.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libkeystore-engine-wifi-hidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeystore-engine-wifi-hidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libkeystore-wifi-hidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeystore-wifi-hidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libkmsetkey.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkmsetkey.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libladder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libladder.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/liblpcnr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblpcnr.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/liblzma.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblzma.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmbrainSDKv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmbrainSDKv.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libmedia_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmedia_helper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libmediautils_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmediautils_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libmeminfo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmeminfo.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libmemunreachable.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmemunreachable.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmfido.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmfido.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmfllcore.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmfllcore.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmiBrightness.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmiBrightness.so \
@@ -2201,7 +1793,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmialgoengine2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmialgoengine2.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmiface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmiface.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmifpext.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmifpext.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libminijail.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libminijail.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libminiui.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libminiui.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmipc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmipc.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmiriskmanager_isee.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmiriskmanager_isee.so \
@@ -2212,7 +1803,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmmc5603.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmmc5603.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmmprofile.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmmprofile.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmnetlink_v104.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmnetlink_v104.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libmnl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmnl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmorpho_HdrChecker.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmorpho_HdrChecker.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmorpho_ImageRefiner.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmorpho_ImageRefiner.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmp4enc_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmp4enc_sa.ca7.so \
@@ -2315,25 +1905,19 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmtkutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmvpu_config_data.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmvpu_config_data.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libmvpu_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmvpu_wrapper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libnbaio_mono.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnbaio_mono.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libnetutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnetutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libneuron_runtime.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libneuron_runtime.6.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libnl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libnvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram_sec.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libnwk_opt_halwrap_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnwk_opt_halwrap_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libnxp_extamp_intf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnxp_extamp_intf.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/liboemcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboemcrypto.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpaperMode.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpaperMode.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libpcap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpcap.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpcdbi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpcdbi.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpcdmr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpcdmr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperfctl_vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpixelflinger.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpixelflinger.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpkm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpkm.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpn560_fw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpn560_fw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libpng.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpng.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpower_timer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower_timer.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpowerhal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpowerhal.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpowerhalwrap_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpowerhalwrap_vendor.so \
@@ -2343,50 +1927,32 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpqsharememory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqsharememory.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpqtuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqtuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libpqxmlparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqxmlparser.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libprocessgroup.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprocessgroup.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libprocinfo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprocinfo.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libprotobuf-cpp-full-21.12.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-full-21.12.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libprotobuf-cpp-lite-21.12.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-lite-21.12.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libpuresoftkeymasterdevice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpuresoftkeymasterdevice.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libratconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libratconfig.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/librcs_volte_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librcs_volte_core.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libreference-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libreference-ril.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/librgbwlightsensor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librgbwlightsensor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/librhytheyecare.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librhytheyecare.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libril.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/librilfusion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librilfusion.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/librilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librilutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/librt_extamp_intf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librt_extamp_intf.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsdr2hdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsdr2hdr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsdrparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsdrparser.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsensor_cal@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsensor_cal@2.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsensor_custom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsensor_custom.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libsfplugin_ccodec_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsfplugin_ccodec_utils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsilkybrightnesscore.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsilkybrightnesscore.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsimaka.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsimaka.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsimlock.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsimlock.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsimmelock.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsimmelock.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsixth.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsixth.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsl_fp_impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsl_fp_impl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libsoft_attestation_cert.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsoft_attestation_cert.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libspeech_enh_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libspeech_enh_lib.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libspeechparser_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libspeechparser_vendor.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libspeexresampler.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libspeexresampler.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libsqlite.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsqlite.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsre.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsre.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libssccalapi@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libssccalapi@2.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libssl-mdapp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libssl-mdapp.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libssl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libssl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libstagefright_aidl_bufferpool2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_aidl_bufferpool2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libstagefright_bufferpool@2.0.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_bufferpool@2.0.1.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libstagefright_bufferqueue_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_bufferqueue_helper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libstagefright_foundation.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_foundation.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libstereoinfoaccessor_vsdof.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstereoinfoaccessor_vsdof.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libstorage_otp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstorage_otp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libstrongswan.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstrongswan.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libswtcc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libswtcc.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libsysenv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsysenv.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libsysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsysutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libteeclientjni.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libteeclientjni.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libteeclientjni@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libteeclientjni@1.1.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libteei_daemon_vfs.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libteei_daemon_vfs.so \
@@ -2394,21 +1960,13 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libthha.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libthha.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libthhclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libthhclient.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libtida@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtida@1.2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libtinyalsa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinyalsa.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libtinyalsav2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinyalsav2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libtinycompress.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinycompress.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libtinyxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinyxml2.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libtranslator_mapi_v3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtranslator_mapi_v3.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libtranslator_mdmi_v2.8.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtranslator_mdmi_v2.8.2.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libtranslator_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtranslator_utils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libtrm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtrm.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libtruetone.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtruetone.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libudf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libudf.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libui.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libui.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libunwindstack.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libunwindstack.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/liburee_meta_drmkeyinstall.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liburee_meta_drmkeyinstall.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutils.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libutilscallstack.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutilscallstack.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libutinterface_custom_md.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutinterface_custom_md.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libutinterface_md.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutinterface_md.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libvcodec_oal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvcodec_oal.so \
@@ -2419,7 +1977,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libverno.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libverno.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libvia-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvia-ril.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libviamipc-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libviamipc-ril.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libvibratorutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvibratorutils.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libvideomode.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvideomode.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libvp8dec_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvp8dec_sa.ca7.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libvp9dec_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvp9dec_sa.ca7.so \
@@ -2427,22 +1984,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libvsim.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvsim.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libvtclib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvtclib.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwapi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwapi.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libwifi-hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifi-hal.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libwifi-system-iface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifi-system-iface.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwifical.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifical.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwifinvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifinvram.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwifinvramdata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifinvramdata.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwifitest.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifitest.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwo.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libwpa_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwpa_client.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwpfa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwpfa.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwvkeybox.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwvkeybox.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libwvkeyboxext.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwvkeyboxext.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxml2.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libz.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libz.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediacas/libclearkeycasplugin.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediadrm/libdrmclearkeyplugin.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediadrm/libmockdrmcryptoplugin.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/meta_wifi_data.so:$(TARGET_COPY_OUT_VENDOR)/lib64/meta_wifi_data.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/mt510_king_front_iii_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt510_king_front_iii_mipi_raw_IdxMgr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/mt510_king_front_iii_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt510_king_front_iii_mipi_raw_tuning.so \
@@ -2458,7 +2007,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/mtk_lbs_service-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mtk_lbs_service-impl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/mtkcam/libmtkcam_streaminfo_plugin-p1stt.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mtkcam/libmtkcam_streaminfo_plugin-p1stt.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/nfc_nci.nqx.default.hw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nfc_nci.nqx.default.hw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/nfc_nci_nxp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nfc_nci_nxp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/nwk_opt_imp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nwk_opt_imp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/ov13b10_shine_front_ii_mipi_raw_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/ov13b10_shine_front_ii_mipi_raw_IdxMgr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/ov13b10_shine_front_ii_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/ov13b10_shine_front_ii_mipi_raw_tuning.so \
@@ -2493,41 +2041,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/sc520_truly_front_i_mipi_raw_xts_IdxMgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sc520_truly_front_i_mipi_raw_xts_IdxMgr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/sc520_truly_front_i_mipi_raw_xts_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sc520_truly_front_i_mipi_raw_xts_tuning.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/sensors.touch.detect.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sensors.touch.detect.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/server_configurable_flags.so:$(TARGET_COPY_OUT_VENDOR)/lib64/server_configurable_flags.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libaecsw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libaecsw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libaecsw_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libaecsw_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libagc1sw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libagc1sw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libagc1sw_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libagc1sw_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libagc2sw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libagc2sw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libagc2sw_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libagc2sw_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libaudiopreprocessing.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libaudiopreprocessing.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libbassboostsw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libbassboostsw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libbundleaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libbundleaidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libbundlewrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libbundlewrapper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libdownmix.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libdownmix.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libdownmixaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libdownmixaidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libdynamicsprocessingaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libdynamicsprocessingaidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libdynproc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libdynproc.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libeffectproxy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libeffectproxy.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libenvreverbsw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libenvreverbsw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libequalizersw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libequalizersw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libextensioneffect.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libextensioneffect.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libhapticgenerator.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libhapticgenerator.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libhapticgeneratoraidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libhapticgeneratoraidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libldnhncr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libldnhncr.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libloudnessenhanceraidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libloudnessenhanceraidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libmisoundfx_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libmisoundfx_aidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libnssw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libnssw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libnssw_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libnssw_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libpreprocessingaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libpreprocessingaidl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libpreprocessingaidl_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libpreprocessingaidl_mtk.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libpresetreverbsw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libpresetreverbsw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libreverbaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libreverbaidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libreverbwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libreverbwrapper.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libvirtualizersw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libvirtualizersw.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libvisualizer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libvisualizer.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libvisualizeraidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libvisualizeraidl.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/soundfx/libvolumesw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libvolumesw.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.mediatek.framework.mtksf_ext-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.framework.mtksf_ext-V2-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.mediatek.framework.mtksf_ext-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.framework.mtksf_ext-V3-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.mediatek.hardware.aee-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.aee-V1-ndk.so \
@@ -2619,9 +2138,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.microtrust.hardware.soter@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.microtrust.hardware.soter@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.microtrust.hardware.thh@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.microtrust.hardware.thh@2.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.nxp.hardware.nfc@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.nxp.hardware.nfc@2.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.nxp.nxpese@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.nxp.nxpese@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.nxp.nxpnfc@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.nxp.nxpnfc@1.0.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.nxp.nxpnfc_aidl-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.nxp.nxpnfc_aidl-V1-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.xiaomi.hardware.blackbox-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.xiaomi.hardware.blackbox-V1-ndk.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.xiaomi.hardware.displayfeature@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.xiaomi.hardware.displayfeature@1.0.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/vendor.xiaomi.hardware.fingerprintextension@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.xiaomi.hardware.fingerprintextension@1.0.so \
@@ -2682,10 +2198,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/thh/ta/e97c270ea5c44c58bcd3384a2fa2539e.ta:$(TARGET_COPY_OUT_VENDOR)/thh/ta/e97c270ea5c44c58bcd3384a2fa2539e.ta \
     vendor/xiaomi/lake/proprietary/vendor/thh/ta/fc32e4da17d342449b01c992d56d71bf.ta:$(TARGET_COPY_OUT_VENDOR)/thh/ta/fc32e4da17d342449b01c992d56d71bf.ta \
     vendor/xiaomi/lake/proprietary/vendor/thh/ta/isee_model.json:$(TARGET_COPY_OUT_VENDOR)/thh/ta/isee_model.json \
-    vendor/xiaomi/lake/proprietary/vendor_dlkm/etc/NOTICE.xml.gz:$(TARGET_COPY_OUT_VENDOR_DLKM)/etc/NOTICE.xml.gz \
-    vendor/xiaomi/lake/proprietary/vendor_dlkm/etc/build.prop:$(TARGET_COPY_OUT_VENDOR_DLKM)/etc/build.prop \
-    vendor/xiaomi/lake/proprietary/vendor_dlkm/etc/fs_config_dirs:$(TARGET_COPY_OUT_VENDOR_DLKM)/etc/fs_config_dirs \
-    vendor/xiaomi/lake/proprietary/vendor_dlkm/etc/fs_config_files:$(TARGET_COPY_OUT_VENDOR_DLKM)/etc/fs_config_files \
     vendor/xiaomi/lake/proprietary/vendor_dlkm/lib/modules/CPU_DVFS.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/CPU_DVFS.ko \
     vendor/xiaomi/lake/proprietary/vendor_dlkm/lib/modules/MTK_INTERNAL_SPM.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/MTK_INTERNAL_SPM.ko \
     vendor/xiaomi/lake/proprietary/vendor_dlkm/lib/modules/Upower.ko:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/Upower.ko \
