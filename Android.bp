@@ -1,0 +1,287 @@
+// AUTO-GENERATED lake vendor prebuilts
+// Prebuilt vendor apps, overlays, framework jar and stock symlinks
+
+java_import {
+    name: "lake_com_fingerprints_extension_jar",
+    jars: ["proprietary/vendor/framework/com.fingerprints.extension.jar"],
+    stem: "com.fingerprints.extension",
+    installable: true,
+    compile_dex: false,
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_CellbroadcastUIResOverlay",
+    src: "proprietary/vendor/overlay/CellbroadcastUIResOverlay/CellbroadcastUIResOverlay.apk",
+    filename: "CellbroadcastUIResOverlay.apk",
+    relative_install_path: "CellbroadcastUIResOverlay",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_FrameworkResOverlay",
+    src: "proprietary/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk",
+    filename: "FrameworkResOverlay.apk",
+    relative_install_path: "FrameworkResOverlay",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_FrameworkResOverlayExt",
+    src: "proprietary/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk",
+    filename: "FrameworkResOverlayExt.apk",
+    relative_install_path: "FrameworkResOverlayExt",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_MtkSettingsResOverlay",
+    src: "proprietary/vendor/overlay/MtkSettingsResOverlay/MtkSettingsResOverlay.apk",
+    filename: "MtkSettingsResOverlay.apk",
+    relative_install_path: "MtkSettingsResOverlay",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_MtkTelephonyServiceResOverlay",
+    src: "proprietary/vendor/overlay/MtkTelephonyServiceResOverlay/MtkTelephonyServiceResOverlay.apk",
+    filename: "MtkTelephonyServiceResOverlay.apk",
+    relative_install_path: "MtkTelephonyServiceResOverlay",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_SettingsProviderResOverlay",
+    src: "proprietary/vendor/overlay/SettingsProviderResOverlay/SettingsProviderResOverlay.apk",
+    filename: "SettingsProviderResOverlay.apk",
+    relative_install_path: "SettingsProviderResOverlay",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_SystemUIResOverlay",
+    src: "proprietary/vendor/overlay/SystemUIResOverlay/SystemUIResOverlay.apk",
+    filename: "SystemUIResOverlay.apk",
+    relative_install_path: "SystemUIResOverlay",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_SystemUIWmShellResOverlay",
+    src: "proprietary/vendor/overlay/SystemUIWmShellResOverlay/SystemUIWmShellResOverlay.apk",
+    filename: "SystemUIWmShellResOverlay.apk",
+    relative_install_path: "SystemUIWmShellResOverlay",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_WifiResMainlineOverlay",
+    src: "proprietary/vendor/overlay/WifiResMainlineOverlay/WifiResMainlineOverlay.apk",
+    filename: "WifiResMainlineOverlay.apk",
+    relative_install_path: "WifiResMainlineOverlay",
+    vendor: true,
+}
+
+prebuilt_overlay {
+    name: "lake_WifiResOverlay",
+    src: "proprietary/vendor/overlay/WifiResOverlay/WifiResOverlay.apk",
+    filename: "WifiResOverlay.apk",
+    relative_install_path: "WifiResOverlay",
+    vendor: true,
+}
+
+android_app_import {
+    name: "lake_IFAAService",
+    apk: "proprietary/vendor/app/IFAAService/IFAAService.apk",
+    presigned: true,
+    preprocessed: true,
+    filename: "IFAAService.apk",
+    relative_install_path: "IFAAService",
+    install_path_skip_module_dir: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    vendor: true,
+}
+
+android_app_import {
+    name: "lake_NetworkStackGoogleGoResOverlay",
+    apk: "proprietary/vendor/app/NetworkStackGoogleGoResOverlay/NetworkStackGoogleGoResOverlay.apk",
+    presigned: true,
+    preprocessed: true,
+    filename: "NetworkStackGoogleGoResOverlay.apk",
+    relative_install_path: "NetworkStackGoogleGoResOverlay",
+    install_path_skip_module_dir: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    vendor: true,
+}
+
+android_app_import {
+    name: "lake_NetworkStackGoogleResOverlay",
+    apk: "proprietary/vendor/app/NetworkStackGoogleResOverlay/NetworkStackGoogleResOverlay.apk",
+    presigned: true,
+    preprocessed: true,
+    filename: "NetworkStackGoogleResOverlay.apk",
+    relative_install_path: "NetworkStackGoogleResOverlay",
+    install_path_skip_module_dir: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    vendor: true,
+}
+
+android_app_import {
+    name: "lake_NetworkStackResOverlay",
+    apk: "proprietary/vendor/app/NetworkStackResOverlay/NetworkStackResOverlay.apk",
+    presigned: true,
+    preprocessed: true,
+    filename: "NetworkStackResOverlay.apk",
+    relative_install_path: "NetworkStackResOverlay",
+    install_path_skip_module_dir: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    vendor: true,
+}
+
+android_app_import {
+    name: "lake_SoterService",
+    apk: "proprietary/vendor/app/SoterService/SoterService.apk",
+    presigned: true,
+    preprocessed: true,
+    filename: "SoterService.apk",
+    relative_install_path: "SoterService",
+    install_path_skip_module_dir: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    vendor: true,
+}
+
+android_app_import {
+    name: "lake_TetheringGoogleResOverlay",
+    apk: "proprietary/vendor/app/TetheringGoogleResOverlay/TetheringGoogleResOverlay.apk",
+    presigned: true,
+    preprocessed: true,
+    filename: "TetheringGoogleResOverlay.apk",
+    relative_install_path: "TetheringGoogleResOverlay",
+    install_path_skip_module_dir: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    vendor: true,
+}
+
+android_app_import {
+    name: "lake_TetheringResOverlay",
+    apk: "proprietary/vendor/app/TetheringResOverlay/TetheringResOverlay.apk",
+    presigned: true,
+    preprocessed: true,
+    filename: "TetheringResOverlay.apk",
+    relative_install_path: "TetheringResOverlay",
+    install_path_skip_module_dir: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_etc_boringssl_self_test_no_zygote_rc",
+    installed_location: "etc/boringssl_self_test.no_zygote.rc",
+    symlink_target: "boringssl_self_test.zygote64_32.rc",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_etc_boringssl_self_test_zygote32_rc",
+    installed_location: "etc/boringssl_self_test.zygote32.rc",
+    symlink_target: "boringssl_self_test.zygote64_32.rc",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib_libdpframework_so",
+    installed_location: "lib/libdpframework.so",
+    symlink_target: "mt6768/libdpframework.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib_libmml_so",
+    installed_location: "lib/libmml.so",
+    symlink_target: "mt6768/libmml.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib_libmtk_drvb_so",
+    installed_location: "lib/libmtk_drvb.so",
+    symlink_target: "mt6768/libmtk_drvb.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib_libpq_sec_so",
+    installed_location: "lib/libpq_sec.so",
+    symlink_target: "mt6768/libpq_sec.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib_libpqparamparser_so",
+    installed_location: "lib/libpqparamparser.so",
+    symlink_target: "mt6768/libpqparamparser.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib64_libdpframework_so",
+    installed_location: "lib64/libdpframework.so",
+    symlink_target: "mt6768/libdpframework.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib64_libmmagent_so",
+    installed_location: "lib64/libmmagent.so",
+    symlink_target: "mt6768/libmmagent.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib64_libmml_so",
+    installed_location: "lib64/libmml.so",
+    symlink_target: "mt6768/libmml.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib64_libmmlpqImpl_so",
+    installed_location: "lib64/libmmlpqImpl.so",
+    symlink_target: "mt6768/libmmlpqImpl.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib64_libmtk_drvb_so",
+    installed_location: "lib64/libmtk_drvb.so",
+    symlink_target: "mt6768/libmtk_drvb.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib64_libpq_sec_so",
+    installed_location: "lib64/libpq_sec.so",
+    symlink_target: "mt6768/libpq_sec.so",
+    vendor: true,
+}
+
+install_symlink {
+    name: "lake_symlink_lib64_libpqparamparser_so",
+    installed_location: "lib64/libpqparamparser.so",
+    symlink_target: "mt6768/libpqparamparser.so",
+    vendor: true,
+}
