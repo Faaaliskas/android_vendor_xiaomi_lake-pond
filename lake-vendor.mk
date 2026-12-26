@@ -3110,49 +3110,6 @@ PRODUCT_COPY_FILES += \
 
 # Restored missing stock VINTF manifests and ODM SKU props
 PRODUCT_COPY_FILES += \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/CommandService.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/CommandService.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/FastSwitch.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/FastSwitch.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.audio.effect.service-aidl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.audio.effect.service-aidl.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.audio.service-aidl.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.bluetooth-service-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.bluetooth-service-mediatek.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.boot-service.mtk.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.boot-service.mtk.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.beanpod.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.gatekeeper-service.beanpod.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.tetheroffload-V1-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.tetheroffload-V1-service.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.usb-aidl-service.mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.usb-aidl-service.mediatek.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.usb.gadget-aidl-service.mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.usb.gadget-aidl-service.mediatek.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.wifi.hostapd.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/bluetooth_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/bluetooth_audio.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/dumpstate-xiaomi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/dumpstate-xiaomi.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/em_hal_service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/em_hal_service.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/gnss-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/gnss-default.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/gnss-mtk.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/gnss-mtk.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/lights-mtk-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/lights-mtk-default.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_allocator.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_allocator.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_hwcomposer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_hwcomposer.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_media_c2_default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_media_c2_default.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_mtkblackbox.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_mtkblackbox.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_thh.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_thh.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mfidoca.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mfidoca.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mtdservice.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mtdservice.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.tidaservice.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.tidaservice.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.vsimapp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.vsimapp.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/manifest_wechat.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_wechat.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/mapper.mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mapper.mediatek.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/memtrack-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/memtrack-mediatek.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/mrm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mrm.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/mtk_lbs_service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mtk_lbs_service.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mtkpower_applist-mtk-default.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/power-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/power-mediatek.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/thermal-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/thermal-mediatek.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature@1.0-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature@1.0-service.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.fx.tunnel@1.0-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.xiaomi.hardware.fx.tunnel@1.0-service.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.xiaomi.hardware.micharge.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.mimd@2.0-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.xiaomi.hardware.mimd@2.0-service.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys.common.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.xiaomi.hardware.misys.common.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys.core.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.xiaomi.hardware.misys.core.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.sensor.citsensorservice@2.0-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.xiaomi.sensor.citsensorservice@2.0-service.xml \
-    vendor/xiaomi/lake/proprietary/vendor/etc/vintf/manifest/vibrator-mtk-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vibrator-mtk-default.xml \
     vendor/xiaomi/lake/proprietary/vendor/odm/etc/build_c3na.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build_c3na.prop \
     vendor/xiaomi/lake/proprietary/vendor/odm/etc/build_c3ncn.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build_c3ncn.prop \
     vendor/xiaomi/lake/proprietary/vendor/odm/etc/build_c3nl.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build_c3nl.prop \
