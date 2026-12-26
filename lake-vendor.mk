@@ -3161,3 +3161,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/odm/etc/build_c3nn.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build_c3nn.prop \
     vendor/xiaomi/lake/proprietary/vendor/odm/etc/build_c3npg.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build_c3npg.prop \
     vendor/xiaomi/lake/proprietary/vendor/odm/etc/build_c3yn.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build_c3yn.prop
+
+# Stock linker.config.pb (avoid libcamera_metadata duplicate) and health HAL (Android 15 libc++)
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/lake/proprietary/vendor/etc/linker.config.pb:$(TARGET_COPY_OUT_VENDOR)/etc/linker.config.pb \
+    vendor/xiaomi/lake/proprietary/vendor/bin/hw/android.hardware.health-service.example:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.health-service.example
