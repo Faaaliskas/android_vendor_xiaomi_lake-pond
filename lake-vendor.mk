@@ -1228,7 +1228,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbt-vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbt-vendor.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libbwc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbwc.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcam.halsensor.hwintegration.isp4t.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcam.halsensor.hwintegration.isp4t.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib/libcamera_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcamera_metadata.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcapctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcapctrl.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libcarrierconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcarrierconfig.so \
     vendor/xiaomi/lake/proprietary/vendor/lib/libccci_util.so:$(TARGET_COPY_OUT_VENDOR)/lib/libccci_util.so \
@@ -1686,7 +1685,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamdrv_isp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_isp.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamdrv_tuning_mgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_tuning_mgr.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamdrv_twin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamdrv_twin.so \
-    vendor/xiaomi/lake/proprietary/vendor/lib64/libcamera_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera_metadata.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcamera_scene.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera_scene.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcameracustom.eis.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.eis.so \
     vendor/xiaomi/lake/proprietary/vendor/lib64/libcameracustom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcameracustom.so \
@@ -3162,7 +3160,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/lake/proprietary/vendor/odm/etc/build_c3npg.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build_c3npg.prop \
     vendor/xiaomi/lake/proprietary/vendor/odm/etc/build_c3yn.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build_c3yn.prop
 
-# Stock linker.config.pb (avoid libcamera_metadata duplicate) and health HAL (Android 15 libc++)
+# Stock Android 15 health HAL (libc++ compat)
 PRODUCT_COPY_FILES += \
-    vendor/xiaomi/lake/proprietary/vendor/etc/linker.config.pb:$(TARGET_COPY_OUT_VENDOR)/etc/linker.config.pb \
     vendor/xiaomi/lake/proprietary/vendor/bin/hw/android.hardware.health-service.example:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.health-service.example
